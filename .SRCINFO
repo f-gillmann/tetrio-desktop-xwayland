@@ -1,0 +1,14 @@
+pkgbase = tetrio-desktop-xwayland
+	pkgdesc = TETR.IO desktop client
+	pkgver = 10.0.0
+	pkgrel = 1
+	url = https://tetr.io/
+	arch = x86_64
+	license = custom
+	depends = libxss
+	source = tetrio-desktop-xwayland-10.0.0.deb::https://tetr.io/about/desktop/builds/10/TETR.IO%20Setup.deb
+	source = LICENSE
+	sha256sums = e3635a6f8d479bbf8dc56fdee7a65b2cf652e9633ef6e1acfc6c6f7055b4abdf
+	sha256sums = 28560c022b9bf2efde3a947620e470971bae8b00276289bffd7de3d6a77dd471
+
+pkgname = tetrio-desktop-xwayland
