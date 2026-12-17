@@ -34,21 +34,50 @@ YOU SPECIFICALLY ACKNOWLEDGE THAT TETR.IO SHALL NOT BE LIABLE FOR USER SUBMISSIO
 The Service is controlled and offered by TETR.IO from its facilities in The Netherlands. TETR.IO makes no representations that the Service is appropriate or available for use in other locations. Those who access or use the Service from other jurisdictions do so at their own volition and are responsible for compliance with local law.
 
 6. INDEMNITY
-You agree to defend, indemnify and hold harmless TETR.IO, its parent corporation, officers, directors, employees and agents, from and against any and all claims, damages, obligations, losses, liabilities, costs or debt, and expenses (including but not limited to attorney's fees) arising from: (i) your use of and access to the Service; (ii) your violation of any term of these Terms of Service; (iii) your violation of any third party right, including without limitation any copyright, property, or privacy right; or (iv) any claim that one of your User Submissions caused damage to a third party.
+You agree to defend, indemnify and hold harmless TETR.IO, its parent corporation, officers, directors, employees and agents, from and against any and all claims, damages, obligations, losses, liabilities, costs or debt, and expenses (including but not limited to attorney's fees) arising from: (i) your use of and access to the Service; (ii) your violation of any term of these Terms of Service; (iii) your violation of any third party right, including without limitation any copyright, property, or privacy right; or (iv) any claim that any of your User-Generated Content caused damage to a third party.
 
 This defense and indemnification obligation will survive these Terms of Service and your use of the Service.
 
-7. YOUR USE OF CONTENT ON THE SITE
-You understand that when using the Service, you will be exposed to User Submissions from a variety of sources, and that TETR.IO is not responsible for the accuracy, usefulness, safety, or intellectual property rights of or relating to such User Submissions.
+7. USER-GENERATED CONTENT
+Certain features of the Service may allow users to generate, submit, upload, or otherwise create content through their use of the Service, including gameplay replays, screenshots, usernames, profile pictures, profile customizations, and other materials (collectively, "User-Generated Content"). You retain ownership of any intellectual property rights you hold in your User-Generated Content. Nothing in these Terms transfers ownership of such rights to the Service.
 
-You further understand and acknowledge that you may be exposed to User Submissions that are inaccurate, offensive, indecent, or objectionable, and you agree to waive, and hereby do waive, any legal or equitable rights or remedies you have or may have against TETR.IO with respect thereto, and agree to indemnify and hold TETR.IO, its Owners/Operators, affiliates, and/or licensors, harmless to the fullest extent allowed by law regarding all matters related to your use of the site.
+However, by creating or submitting User-Generated Content through the Service, you grant TETR.IO and its operators a worldwide, non-exclusive, royalty-free licence to host, store, reproduce, process, modify, display, perform, distribute, and make your User-Generated Content available to other users and the public, to the extent reasonably necessary for the operation, provision, promotion, and improvement of the Service.
 
-8. USER SUBMISSIONS AND CONTENT REMOVAL
-TETR.IO does not endorse any User Submission or any opinion, recommendation, or advice expressed therein, and TETR.IO expressly disclaims any and all liability in connection with User Submissions.
-TETR.IO does not permit copyright infringing activities and infringement of intellectual property rights on its Website, and TETR.IO will remove all Content and User Submissions if properly notified that such Content or User Submission infringes on another's intellectual property rights.
-TETR.IO reserves the right to remove Content and User Submissions without prior notice.
+The Service may grant sublicences to its hosting providers, infrastructure providers, distribution partners, and other service providers to the extent necessary to exercise the rights described above.
 
-9. PRIVACY POLICIES
+You represent that you have the necessary rights and permissions to submit your User-Generated Content and grant the licence described in this section, and that doing so does not knowingly infringe the rights of any third party or violate applicable law. You acknowledge that User-Generated Content may be visible to other users or, where applicable, the general public. You should not submit content that you do not wish to be shared in this manner.
+
+8. INTERACTIONS WITH USER-GENERATED CONTENT
+You understand that when using the Service, you will be exposed to User-Generated Content from a variety of sources, and that TETR.IO is not responsible for the accuracy, usefulness, safety, or intellectual property rights of or relating to such submissions.
+
+You further understand and acknowledge that you may be exposed to User-Generated Content that is inaccurate, offensive, indecent, or objectionable, and you agree to waive, and hereby do waive, any legal or equitable rights or remedies you have or may have against TETR.IO with respect thereto, and agree to indemnify and hold TETR.IO, its Owners/Operators, affiliates, and/or licensors, harmless to the fullest extent allowed by law regarding all matters related to your use of the site.
+
+TETR.IO does not endorse any User-Generated Content or any opinion, recommendation, or advice expressed therein, and TETR.IO expressly disclaims any and all liability in connection with user submissions. TETR.IO does not permit copyright infringing activities and infringement of intellectual property rights through its services, and TETR.IO will remove all User-Generated Content if properly notified that such content infringes on another's intellectual property rights. TETR.IO reserves the right to remove, restrict access to, or disable User-Generated Content at its discrection, with or without prior notice.
+
+9. PROPRIETARY RIGHTS
+By using the Service, you acknowledge and agree that all content and materials made available through or as part of the Service, including but not limited to software, source code, object code, scripts, text, names, trademarks, logos, graphics, illustrations, sprites, textures, models, animations, user interface elements, designs, sound effects, music, and other audiovisual or creative assets (collectively, the "Content"), are protected by applicable copyright, trademark, patent and other intellectual property laws.
+
+The Content may be owned by the Service, its operators, licensors, or other third parties. Nothing in these Terms grants you any ownership rights in the Content. You are granted only a limited, non-exclusive, non-transferable, revocable right to access and use the Content as necessary for your permitted use of the Service. You may not, without the prior express written permission of the relevant rights holder:
+
+Copy, reproduce, extract, download, redistribute, publish, sell, license, sublicense, or otherwise exploit any Content, in whole or in part, outside the ordinary intended use of the Service.
+
+Copy, recreate, imitate, or produce derivative works from the Service's proprietary code, assets, graphics, audio, animations, user interface, designs, or other Content, whether in whole or in substantial part.
+
+Reverse engineer, decompile, disassemble, unpack, decrypt, modify, or otherwise attempt to discover or extract the source code, underlying structure, implementation, or proprietary components of the Service, except to the extent expressly permitted by applicable law.
+
+Use automated tools, scripts, bots, crawlers, scraping software, artificial intelligence systems, or other automated or manual methods to systematically extract, collect, reproduce, or replicate Content from the Service.
+
+Upload, submit, or otherwise provide any Content to an artificial intelligence system, generative AI tool, code-generation tool, or similar service for the purpose of reproducing, recreating, cloning, or generating copies or substantially similar versions of the Service, its software, or its proprietary assets.
+
+Use any Content, source code, extracted assets, or information obtained through reverse engineering to develop, train, generate, distribute, or commercialise a competing or substantially similar product or service.
+
+These restrictions apply regardless of the tools, techniques, or technologies used, including but not limited to artificial intelligence, machine learning, automated code-generation systems, and third-party services. Any use of the Content not expressly permitted by these Terms requires prior written authorisation from the relevant rights holder.
+
+Notwithstanding the restrictions set out above, you are expressly permitted to record, stream, broadcast, publish, and share video content depicting gameplay of the Service, including screenshots, gameplay footage, reviews, tutorials, guides, commentary, and other similar content. Furthermore, you are, within reasonable limits, expressly permitted to run gameplay events (colloquially "tournaments") where the game as presented in the Services is played, and extends to the audiovisual content created from such an event.
+
+This permission includes the right to monetise such content through platforms and services such as Twitch, YouTube, and other video-sharing or streaming platforms, including through advertising revenue, subscriptions, donations, sponsorships, and similar monetisation methods. This permission is granted on the condition that your content depicts genuine gameplay or is otherwise substantially based on original commentary, criticism, review, or other creative contributions, and does not falsely imply that your content is officially produced, endorsed, or sponsored by the Service. This permission does not transfer ownership of any intellectual property and does not grant any rights beyond those expressly stated in this section.
+
+10. PRIVACY POLICIES
 TETR.IO finds your privacy most important, and we value your use of our services. TETR.IO's services are free of any charge, no prior registration is needed for the use of these services. TETR.IO will explicitly ask for information about you when such information is needed for use of the services provided by TETR.IO. Any submission of any personal information is done only with your voluntary act, or automatically where necessary to provide diagnostics and feedback. TETR.IO keeps all private and personal information private, and does not, or will not share this information with any third parties except under the following circumstances:
 
 When such action is necessary to conform to legal requirements or comply with legal processes.
@@ -56,4 +85,3 @@ When such action is necessary to conform to legal requirements or comply with le
 When such action is necessary to protect and defend rights or property of TETR.IO.
 
 When such action is necessary to enforce TETR.IO terms and conditions of service.
-

@@ -1,5 +1,5 @@
 pkgname=tetrio-desktop-xwayland
-pkgver=10.0.0
+pkgver=11.0.0
 pkgrel=1
 pkgdesc='TETR.IO desktop client'
 arch=('x86_64')
@@ -8,8 +8,8 @@ url='https://tetr.io/'
 depends=('libxss')
 source=("$pkgname-$pkgver.deb::https://tetr.io/about/desktop/builds/${pkgver%.*.*}/TETR.IO%20Setup.deb"
         LICENSE) # https://tetr.io/about/terms/
-sha256sums=('e3635a6f8d479bbf8dc56fdee7a65b2cf652e9633ef6e1acfc6c6f7055b4abdf'
-            '28560c022b9bf2efde3a947620e470971bae8b00276289bffd7de3d6a77dd471')
+sha256sums=('30d09f2e6ae122e906257554206272b0b45097aa2d822c5c8dbf51a8eda37d14'
+            '1f40e9fd863da2793c4b9cd96f8a74fc89ac3cee0ebd1847aa11408c27891d38')
 
 package() {
     cd "$srcdir"
